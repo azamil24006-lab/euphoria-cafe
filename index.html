@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Euphoria Cafe</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:#fafafa;
+color:#333;
+}
+
+header{
+background:#111;
+color:white;
+padding:20px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+header h1{
+font-size:28px;
+letter-spacing:2px;
+}
+
+nav a{
+color:white;
+margin-left:25px;
+text-decoration:none;
+font-weight:500;
+}
+
+nav a:hover{
+color:#ffb703;
+}
+
+.hero{
+height:90vh;
+background:linear-gradient(rgba(0,0,0,0.6),rgba(0,0,0,0.6)),
+url("https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb");
+background-size:cover;
+background-position:center;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+color:white;
+}
+
+.hero h2{
+font-size:55px;
+}
+
+.hero p{
+margin-top:10px;
+font-size:18px;
+}
+
+.btn{
+display:inline-block;
+margin-top:20px;
+padding:12px 28px;
+background:#ffb703;
+color:black;
+text-decoration:none;
+border-radius:30px;
+font-weight:600;
+}
+
+.section{
+padding:80px 10%;
+}
+
+.section h2{
+text-align:center;
+margin-bottom:40px;
+font-size:36px;
+}
+
+.about{
+display:flex;
+gap:40px;
+align-items:center;
+flex-wrap:wrap;
+}
+
+.about img{
+width:420px;
+border-radius:10px;
+}
+
+.menu-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+.menu-item{
+background:white;
+padding:25px;
+border-radius:10px;
+box-shadow:0 5px 20px rgba(0,0,0,0.1);
+}
+
+.menu-item h3{
+margin-bottom:10px;
+}
+
+.gallery{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.gallery img{
+width:100%;
+border-radius:10px;
+transition:0.3s;
+}
+
+.gallery img:hover{
+transform:scale(1.05);
+}
+
+.contact{
+background:#111;
+color:white;
+text-align:center;
+padding:60px 10%;
+}
+
+footer{
+background:black;
+color:white;
+text-align:center;
+padding:15px;
+font-size:14px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+<h1>Euphoria Cafe</h1>
+
+<nav>
+<a href="#">Home</a>
+<a href="#about">About</a>
+<a href="#menu">Menu</a>
+<a href="#gallery">Gallery</a>
+<a href="#contact">Visit</a>
+</nav>
+</header>
+
+
+<section class="hero">
+
+<div>
+<h2>Welcome to Euphoria Cafe</h2>
+<p>Great Coffee • Amazing Food • Perfect Hangout</p>
+<a class="btn" href="#menu">View Menu</a>
+</div>
+
+</section>
+
+
+<section class="section" id="about">
+
+<h2>About Our Cafe</h2>
+
+<div class="about">
+
+<img src=https://lh3.googleusercontent.com/gps-cs-s/AHVAwersD5Az-nov2Uw-MqzAOaXCbyMspooSgfJYLq9xRNfydFYmBiAW-HLLNMYqeFMgBQoDvEecIpIPejmQX5Y7KB-0pNiNBwJ4-OlGMOMf0UCSTiB_Z5fVjUo_LibOX9_RvNOs76w_gXOpnkLG=s1360-w1360-h1020-rw>
+<p>
+
+Euphoria Cafe is one of the best chill spots in Talegaon Dabhade.  
+Enjoy delicious coffee, burgers, fries and sandwiches in a modern aesthetic cafe environment.
+
+Perfect place for:
+✔ Friends hangout  
+✔ Coffee dates  
+✔ Work & chill  
+
+Come experience great food and a relaxing vibe at **Euphoria Cafe**.
+
+</p>
+
+</div>
+
+</section>
+
+
+<section class="section" id="menu">
+
+<h2>Popular Menu</h2>
+
+<div class="menu-grid">
+
+<div class="menu-item">
+<h3>☕ Coffee</h3>
+<p>Hot Coffee - ₹49</p>
+<p>Moka Coffee - ₹79</p>
+<p>Caramel Coffee - ₹79</p>
+</div>
+
+<div class="menu-item">
+<h3>🍔 Burgers</h3>
+<p>Veg Burger - ₹79</p>
+<p>Veg Cheese Burger - ₹99</p>
+<p>Chicken Zinger - ₹119</p>
+</div>
+
+<div class="menu-item">
+<h3>🍟 Fries</h3>
+<p>Simple Fries - ₹79</p>
+<p>Peri Peri Fries - ₹99</p>
+<p>Tandoori Fries - ₹119</p>
+</div>
+
+<div class="menu-item">
+<h3>🥪 Sandwich</h3>
+<p>Veg Sandwich - ₹79</p>
+<p>Cheese Sandwich - ₹99</p>
+<p>Peri Peri Sandwich - ₹99</p>
+</div>
+
+</div>
+
+</section>
+
+
+<section class="section" id="gallery">
+
+<h2>Our Cafe</h2>
+
+<div class="gallery">
+
+<img src="https://lh3.googleusercontent.com/gps-cs-s/AHVAweojL2P9hbxbFhxC-ILe1EXJSHqYxgME1TeiSAuMKQ-Cl1i4prTgclpRyjaO0lpB5Gf0oJ1O_kKKgqDGw1Amo37QgAJm2DrBPW1e9vkGpsQd5h0wT1wFGsX-6t2SqJBjf6t8yNpr2A=s1360-w1360-h1020-rw">
+<img src="https://lh3.googleusercontent.com/gps-cs-s/AHVAweoI810K8GVHTlzyoL-RafVakODRssxr-8KTX_JK32TET1RoGLVafKjYQQF80HhevojwHW-4-HFmvz5jpuaApM6uUKfbSy6kOLBkW8El18jQVUEl3FiFSyybNqA8oCDHvt-55d2XsQ=s1360-w1360-h1020-rw">
+<img src="https://lh3.googleusercontent.com/gps-cs-s/AHVAweo-naNdLq0vYCH4BAefAwhhyMbng3haca9TqVfNAgw0Uya-1vah0fjG8P-rOqSuouubJRRrSZ8zfOqhWelbP8HNHvvZv69wZ8e8nK3Iml3CIMFDRlJBPIWR4M_fkJmb6h_KNVQ=s1360-w1360-h1020-rw">
+<img src="https://lh3.googleusercontent.com/gps-cs-s/AHVAweoY1vWlslwBalmGI0u1lmpJEjSerFOF2jz8aBe22AZC-kpjCkHYu-NiIMhZDJbucfV4Ta44a82EMVSfbRYo_4TBYj2n_3q2S3sAMqtWIvpb2RupNVX-BVnYZ-J6ao0NjgSf5KM2=s1360-w1360-h1020-rw">
+
+</div>
+
+</section>
+
+
+<section class="contact" id="contact">
+
+<h2>Visit Us</h2>
+
+<p><b>📍 Address</b></p>
+<p>QM38+WQ Talegaon Dabhade, Maharashtra/p>
+
+<br>
+
+<p><b>🕒 Opening Time</b></p>
+<p>Sunday	10 am–11 pm</p>
+<p>Monday	10 am–11 </p>
+<p>Tuesday	10 am–11 pm</p>
+<p>Wednesday	10 am–11 pm</p>
+<p>Thursday	10 am–11 pm</p>
+<p>Friday	10 am–11 pm</p>
+<p>Saturday	10 am–11 pm</p>
+
+
+<br>
+
+<iframe
+width="100%"
+height="300"
+style="border:0"
+loading="lazy"
+allowfullscreen
+src="https://maps.google.com/maps?q=QM38+WQ%20Talegaon%20Dabhade&t=&z=15&ie=UTF8&iwloc=&output=embed">
+</iframe>
+
+</section>
+
+
+<footer>
+
+© 2026 Euphoria Cafe • All Rights Reserved
+
+</footer>
+
+</body>
+</html>
